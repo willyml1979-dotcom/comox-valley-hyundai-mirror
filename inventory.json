@@ -1,7 +1,7 @@
 {
   "dealership": "Comox Valley Hyundai",
-  "generated_at": "2026-12-10T12:07:27",
-  "vehicle_count": 104,
+  "generated_at": "2026-12-10T12:22:38",
+  "vehicle_count": 108,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -705,7 +705,7 @@
       "make": "Hyundai",
       "model": "Palisade",
       "condition": "new",
-      "price": 61995.0,
+      "price": 60995.0,
       "price_currency": "CAD"
     },
     {
@@ -716,7 +716,7 @@
       "make": "Hyundai",
       "model": "Santa Fe Hybrid",
       "condition": "new",
-      "price": 54995.0,
+      "price": 53995.0,
       "price_currency": "CAD"
     },
     {
@@ -783,17 +783,6 @@
       "model": "Tucson",
       "condition": "new",
       "price": 37899.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Hyundai Tucson Preferredin Courtenay",
-      "vin": "KM8JCCDE9TU496816",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/new/c5bdbbcf5e8e.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "new",
-      "price": 41849.0,
       "price_currency": "CAD"
     },
     {
@@ -874,17 +863,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Hyundai Tucson Hybrid Night Editionin Courtenay",
-      "vin": "KM8JBDD10TU500922",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/new/ea1c82c1158a.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 45199.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Hyundai Venue Preferredin Courtenay",
       "vin": "KMHRC8A30TU482564",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/new/45099fcc3aa8.html",
@@ -892,7 +870,7 @@
       "make": "Hyundai",
       "model": "Venue",
       "condition": "new",
-      "price": 25495.0,
+      "price": 24995.0,
       "price_currency": "CAD"
     },
     {
@@ -915,6 +893,28 @@
       "model": "Venue",
       "condition": "new",
       "price": 26749.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Hyundai IONIQ 5 Trendin Courtenay",
+      "vin": "KM8KNDDC6VU432996",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/new/a71951a26e8e.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "IONIQ 5",
+      "condition": "new",
+      "price": 58745.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Hyundai IONIQ 5 Trendin Courtenay",
+      "vin": "KM8KNDDC9VU433009",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/new/f21a01674e8c.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "IONIQ 5",
+      "condition": "new",
+      "price": 58745.0,
       "price_currency": "CAD"
     },
     {
@@ -951,6 +951,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2027 Hyundai Kona Preferredin Courtenay",
+      "vin": "KM8HCCAB7VU554661",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/new/0cb99adb3fd5.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Kona",
+      "condition": "new",
+      "price": 37049.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2027 Hyundai Kona Electric Preferredin Courtenay",
       "vin": "KM8HC3A68VU048677",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/new/d52680d3f05d.html",
@@ -974,8 +985,30 @@
     },
     {
       "name": "New 2027 Hyundai Kona Electric Preferredin Courtenay",
-      "vin": "KM8HD3A67VU049347",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/new/7a8a2c26c5cd.html",
+      "vin": "KM8HD3A65VU051341",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/new/f1f77dc395f5.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "condition": "new",
+      "price": 46495.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Hyundai Kona Electric Preferredin Courtenay",
+      "vin": "KM8HD3A62VU051023",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/new/ec05c09ff710.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "condition": "new",
+      "price": 47399.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Hyundai Kona Electric Preferredin Courtenay",
+      "vin": "KM8HD3A61VU051837",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/new/7fd89fa7f66e.html",
       "year": 2027,
       "make": "Hyundai",
       "model": "Kona Electric",
@@ -991,7 +1024,7 @@
       "make": "Hyundai",
       "model": "Palisade Hybrid",
       "condition": "new",
-      "price": 69995.0,
+      "price": 67995.0,
       "price_currency": "CAD"
     },
     {
@@ -1036,6 +1069,17 @@
       "model": "Santa Fe Hybrid",
       "condition": "new",
       "price": 52349.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Hyundai Venue Preferredin Courtenay",
+      "vin": "KMHRC8A37VU510508",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/new/873363b77ba9.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Venue",
+      "condition": "new",
+      "price": 27999.0,
       "price_currency": "CAD"
     }
   ]
