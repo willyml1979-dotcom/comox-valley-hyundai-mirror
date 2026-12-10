@@ -1,7 +1,7 @@
 {
   "dealership": "Comox Valley Hyundai",
-  "generated_at": "2026-11-18T19:27:36",
-  "vehicle_count": 103,
+  "generated_at": "2026-12-10T12:07:27",
+  "vehicle_count": 104,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -30,19 +30,43 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Chevrolet HHR 2009 for salein Courtenay",
+      "vin": "3GNCA33B69S604481",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/5a64ce7c4b31.html",
+      "condition": "used",
+      "price": 3897.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Cadillac SRX 2010 for salein Courtenay",
+      "vin": "3GYFNDEY7AS638008",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/2dc46dbb9184.html",
+      "condition": "used",
+      "price": 9897.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Dodge Grand Caravan 2011 for salein Courtenay",
+      "vin": "2D4RN4DG7BR756752",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/6debb8ab2f18.html",
+      "condition": "used",
+      "price": 6897.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Accent 2011 for salein Courtenay",
+      "vin": "KMHCN3BC7BU205104",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/e5b6343f07d4.html",
+      "condition": "used",
+      "price": 3897.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Nissan Frontier 2012 for salein Courtenay",
       "vin": "1N6BD0CT9CC473026",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/5ddb1101d9ea.html",
       "condition": "used",
       "price": 12899.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Volkswagen Golf Wagon 2012 for salein Courtenay",
-      "vin": "3VWML7AJ0CM677640",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/41fecc0deacf.html",
-      "condition": "used",
-      "price": 11899.0,
       "price_currency": "CAD"
     },
     {
@@ -54,27 +78,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Kia Forte 2014 for salein Courtenay",
-      "vin": "KNAFZ4A8XE5146473",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/6df3a30b4b99.html",
-      "condition": "used",
-      "price": 9897.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Kia Soul 2014 for salein Courtenay",
       "vin": "KNDJP3A59E7067707",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/122db86c4dc9.html",
       "condition": "used",
       "price": 7899.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "GMC Sierra 1500 2015 for salein Courtenay",
-      "vin": "3GTU2UEC2FG245473",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/a0599262e6f4.html",
-      "condition": "used",
-      "price": 20699.0,
       "price_currency": "CAD"
     },
     {
@@ -102,6 +110,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Ford Edge 2017 for salein Courtenay",
+      "vin": "2FMPK4K96HBC56662",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/0e1365b9947a.html",
+      "condition": "used",
+      "price": 14897.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Ford Escape 2017 for salein Courtenay",
       "vin": "1FMCU9GD6HUE60696",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/9f2db303434d.html",
@@ -110,27 +126,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Hyundai Santa Fe Sport 2017 for salein Courtenay",
-      "vin": "5XYZUDLA5HG402996",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/7eb508ffe403.html",
-      "condition": "used",
-      "price": 16899.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Ford F-150 2018 for salein Courtenay",
-      "vin": "1FTFW1EG4JKC98322",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/dc8aab80b0d5.html",
-      "condition": "used",
-      "price": 21999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Ford Flex 2018 for salein Courtenay",
       "vin": "2FMHK6D85JBA00216",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/7f07b5bb6745.html",
       "condition": "used",
       "price": 10897.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Wrangler 2018 for salein Courtenay",
+      "vin": "1C4HJXEN3JW135100",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/220ea0a16c3c.html",
+      "condition": "used",
+      "price": 20999.0,
       "price_currency": "CAD"
     },
     {
@@ -198,19 +206,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Hyundai Kona Electric 2023 for salein Courtenay",
-      "vin": "KM8K23AG5PU160633",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/ffa6faf830b6.html",
-      "condition": "used",
-      "price": 25899.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Hyundai Santa Fe 2023 for salein Courtenay",
       "vin": "5NMS3DAJ8PH566643",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/fd55709e778e.html",
       "condition": "used",
       "price": 31699.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda CX-5 2024 for salein Courtenay",
+      "vin": "JM3KFBCL3R0506970",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/a746c8a7b464.html",
+      "condition": "used",
+      "price": 27899.0,
       "price_currency": "CAD"
     },
     {
@@ -234,7 +242,7 @@
       "vin": "WBX73EF01S5343564",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/ee0e4a13bec1.html",
       "condition": "used",
-      "price": 37897.0,
+      "price": 36897.0,
       "price_currency": "CAD"
     },
     {
@@ -254,19 +262,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Hyundai Venue 2025 for salein Courtenay",
-      "vin": "KMHRC8A38SU394716",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/568dbf0e74c8.html",
+      "name": "Mazda CX-30 2025 for salein Courtenay",
+      "vin": "3MVDMBBM1SM766920",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/15ab818e24df.html",
       "condition": "used",
-      "price": 18897.0,
+      "price": 28999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Nissan Kicks Play 2025 for salein Courtenay",
-      "vin": "3N1CP5CV0SL491188",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/943a0b97bffa.html",
+      "name": "Mazda CX-5 2025 for salein Courtenay",
+      "vin": "JM3KFBCL4S0706634",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/21b2902600b6.html",
       "condition": "used",
-      "price": 20897.0,
+      "price": 29897.0,
       "price_currency": "CAD"
     },
     {
@@ -327,6 +335,50 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2009 Chevrolet HHR LSin Courtenay",
+      "vin": "3GNCA33B69S604481",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/ed4859b4dcca.html",
+      "year": 2009,
+      "make": "Chevrolet",
+      "model": "HHR LSin Courtenay",
+      "condition": "used",
+      "price": 3897.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2010 Cadillac SRX Luxury Collectionin Courtenay",
+      "vin": "3GYFNDEY7AS638008",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/8a968a547ad0.html",
+      "year": 2010,
+      "make": "Cadillac",
+      "model": "SRX Luxury Collectionin Courtenay",
+      "condition": "used",
+      "price": 9897.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2011 Dodge Grand Caravan SXTin Courtenay",
+      "vin": "2D4RN4DG7BR756752",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/71e28541d4f2.html",
+      "year": 2011,
+      "make": "Dodge",
+      "model": "Grand Caravan",
+      "condition": "used",
+      "price": 6897.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2011 Hyundai Accent Lin Courtenay",
+      "vin": "KMHCN3BC7BU205104",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/5afa60c4223d.html",
+      "year": 2011,
+      "make": "Hyundai",
+      "model": "Accent",
+      "condition": "used",
+      "price": 3897.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2012 Nissan Frontier Sin Courtenay",
       "vin": "1N6BD0CT9CC473026",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/a3cf250a5e56.html",
@@ -335,17 +387,6 @@
       "model": "Frontier",
       "condition": "used",
       "price": 12899.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2012 Volkswagen Golf Wagon Comfortlinein Courtenay",
-      "vin": "3VWML7AJ0CM677640",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/80f62a745582.html",
-      "year": 2012,
-      "make": "Volkswagen",
-      "model": "Golf",
-      "condition": "used",
-      "price": 11899.0,
       "price_currency": "CAD"
     },
     {
@@ -360,17 +401,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2014 Kia Forte SXin Courtenay",
-      "vin": "KNAFZ4A8XE5146473",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/426b9181a8cc.html",
-      "year": 2014,
-      "make": "Kia",
-      "model": "Forte",
-      "condition": "used",
-      "price": 9897.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2014 Kia Soul EXin Courtenay",
       "vin": "KNDJP3A59E7067707",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/9e5a59f51c7b.html",
@@ -379,17 +409,6 @@
       "model": "Soul",
       "condition": "used",
       "price": 7899.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015 GMC Sierra 1500 SLEin Courtenay",
-      "vin": "3GTU2UEC2FG245473",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/6f1def1cad3e.html",
-      "year": 2015,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "used",
-      "price": 20699.0,
       "price_currency": "CAD"
     },
     {
@@ -426,6 +445,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2017 Ford Edge Titaniumin Courtenay",
+      "vin": "2FMPK4K96HBC56662",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/4253b028828c.html",
+      "year": 2017,
+      "make": "Ford",
+      "model": "Edge",
+      "condition": "used",
+      "price": 14897.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2017 Ford Escape SEin Courtenay",
       "vin": "1FMCU9GD6HUE60696",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/f0566f3c7d60.html",
@@ -437,39 +467,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Hyundai Santa Fe Sport Limitedin Courtenay",
-      "vin": "5XYZUDLA5HG402996",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/81e2ca3a5767.html",
-      "year": 2017,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used",
-      "price": 16899.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Mazda3 GXin Courtenay",
-      "vin": "JM1BN1U77H1134758",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/3282cc5fe142.html",
-      "year": 2017,
-      "make": "Mazda3",
-      "model": "GXin Courtenay",
-      "condition": "used",
-      "price": 10999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Ford F-150 Lariatin Courtenay",
-      "vin": "1FTFW1EG4JKC98322",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/8277b1106b10.html",
-      "year": 2018,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 21999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2018 Ford Flex Limitedin Courtenay",
       "vin": "2FMHK6D85JBA00216",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/5e6005c54502.html",
@@ -478,6 +475,17 @@
       "model": "Flex",
       "condition": "used",
       "price": 10897.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 Jeep Wrangler Saharain Courtenay",
+      "vin": "1C4HJXEN3JW135100",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/2b44b301f04a.html",
+      "year": 2018,
+      "make": "Jeep",
+      "model": "Wrangler",
+      "condition": "used",
+      "price": 20999.0,
       "price_currency": "CAD"
     },
     {
@@ -580,17 +588,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Hyundai Kona Electric Preferredin Courtenay",
-      "vin": "KM8K23AG5PU160633",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/70cb9a64d741.html",
-      "year": 2023,
-      "make": "Hyundai",
-      "model": "Kona Electric",
-      "condition": "used",
-      "price": 25899.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Hyundai Santa Fe Preferredin Courtenay",
       "vin": "5NMS3DAJ8PH566643",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/4acf653b35eb.html",
@@ -599,6 +596,17 @@
       "model": "Santa Fe",
       "condition": "used",
       "price": 31699.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Mazda CX-5 GSin Courtenay",
+      "vin": "JM3KFBCL3R0506970",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/10596526ad4b.html",
+      "year": 2024,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "used",
+      "price": 27899.0,
       "price_currency": "CAD"
     },
     {
@@ -631,7 +639,7 @@
       "make": "BMW",
       "model": "X1",
       "condition": "used",
-      "price": 37897.0,
+      "price": 36897.0,
       "price_currency": "CAD"
     },
     {
@@ -646,36 +654,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Hyundai Venue Preferredin Courtenay",
-      "vin": "KMHRC8A38SU394716",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/dd15cf960133.html",
+      "name": "2025 Mazda CX-30 GXin Courtenay",
+      "vin": "3MVDMBBM1SM766920",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/6e660c818b3c.html",
       "year": 2025,
-      "make": "Hyundai",
-      "model": "Venue",
+      "make": "Mazda",
+      "model": "CX-30",
       "condition": "used",
-      "price": 18897.0,
+      "price": 28999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Hyundai Venue Preferredin Courtenay",
-      "vin": "KMHRC8A36SU397744",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/414125c24093.html",
+      "name": "2025 Mazda CX-5 GSin Courtenay",
+      "vin": "JM3KFBCL4S0706634",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/5064845989dd.html",
       "year": 2025,
-      "make": "Hyundai",
-      "model": "Venue",
+      "make": "Mazda",
+      "model": "CX-5",
       "condition": "used",
-      "price": 18897.0,
+      "price": 29897.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Nissan Kicks Play SVin Courtenay",
-      "vin": "3N1CP5CV0SL491188",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/aaf750255508.html",
+      "name": "2025 Toyota RAV4 LEin Courtenay",
+      "vin": "2T3B1RFV3SC511490",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-hyundai-mirror/used/6c336d93998e.html",
       "year": 2025,
-      "make": "Nissan",
-      "model": "Kicks",
+      "make": "Toyota",
+      "model": "RAV4",
       "condition": "used",
-      "price": 20897.0,
+      "price": 32897.0,
       "price_currency": "CAD"
     },
     {
